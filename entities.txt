@@ -89,6 +89,7 @@ weapon_supernailgun
 weapon_grenadelauncher
 weapon_rocketlauncher
 weapon_lightning
+weapon_plasma
 ambient_drip
 ambient_drone
 ambient_comp_hum

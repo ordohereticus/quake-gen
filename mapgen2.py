@@ -280,7 +280,24 @@ class QuakeMapGenerator2:
             'classname': 'weapon_supershotgun',
             'origin': f"{spawn_center[0]} {spawn_center[1] + 64} 24"
         })
-        print("  Added: Supplies (health, ammo, weapon)")
+
+        # Add custom plasma rifle weapon in arena room (room 2)
+        if len(self.rooms) > 2:
+            arena_center = self.rooms[2]['center']
+            self.entities.append({
+                'classname': 'weapon_plasma',
+                'origin': f"{arena_center[0]} {arena_center[1]} 24"
+            })
+            # Add cells (ammo for plasma rifle) nearby
+            self.entities.append({
+                'classname': 'item_cells',
+                'origin': f"{arena_center[0] + 96} {arena_center[1]} 24"
+            })
+            self.entities.append({
+                'classname': 'item_cells',
+                'origin': f"{arena_center[0] - 96} {arena_center[1]} 24"
+            })
+            print("  Added: Supplies (health, ammo, weapons including PLASMA RIFLE)")
 
         # Add monsters to rooms based on design
         monster_count = 0
