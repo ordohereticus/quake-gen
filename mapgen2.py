@@ -83,7 +83,7 @@ class QuakeMapGenerator2:
 
         # Monster pools by type (mix melee, ranged, flying as per best practices)
         self.monster_pools = {
-            'melee': ['monster_knight', 'monster_dog', 'monster_demon1'],
+            'melee': ['monster_knight', 'monster_dog', 'monster_demon1', 'monster_wraith'],
             'ranged': ['monster_army', 'monster_ogre', 'monster_enforcer'],
             'flying': [],  # Will add if we have vertical space
             'boss': ['monster_shambler']

@@ -414,6 +414,7 @@ class QuakeDungeonGenerator:
                 'monster_ogre',
                 'monster_knight',
                 'monster_hell_knight',
+                'monster_wraith',  # Custom: spectral enemy with phase ability and curse attacks
                 'monster_demon1',
                 'monster_zombie',
                 'monster_enforcer',
